@@ -1,0 +1,156 @@
+.app-shell {
+	min-height: 100vh;
+	background: linear-gradient(120deg, #f4f8ff 0%, #eaf3f6 100%);
+}
+
+.container {
+	max-width: 980px;
+	margin: 0 auto;
+	padding: 32px 16px 48px;
+}
+
+.hero h1 {
+	margin: 0;
+	color: #0b233f;
+	font-size: 2rem;
+}
+
+.hero p {
+	margin-top: 10px;
+	color: #3d5874;
+}
+
+.feature-pills {
+	display: flex;
+	gap: 8px;
+	flex-wrap: wrap;
+	margin-top: 12px;
+}
+
+.feature-pills span {
+	padding: 6px 10px;
+	border-radius: 999px;
+	background: #e4eef8;
+	color: #13416e;
+	font-size: 0.85rem;
+	font-weight: 600;
+}
+
+.card {
+	background: #ffffff;
+	border-radius: 14px;
+	padding: 20px;
+	margin-top: 18px;
+	box-shadow: 0 10px 28px rgba(13, 38, 76, 0.08);
+}
+
+.card h2 {
+	margin-top: 0;
+	color: #0b233f;
+}
+
+.form-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 12px;
+}
+
+.form-grid input {
+	padding: 10px 12px;
+	border: 1px solid #cdd9e5;
+	border-radius: 10px;
+	font-size: 0.95rem;
+}
+
+.form-actions {
+	grid-column: 1 / -1;
+	display: flex;
+	gap: 10px;
+}
+
+button {
+	border: none;
+	border-radius: 10px;
+	padding: 10px 14px;
+	background: #145ca8;
+	color: #ffffff;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+button:hover {
+	opacity: 0.92;
+}
+
+.secondary-btn {
+	background: #dce7f4;
+	color: #153553;
+}
+
+.danger-btn {
+	background: #c13f3f;
+}
+
+.list-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+	flex-wrap: wrap;
+}
+
+.list-tools {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+.search-input {
+	padding: 10px 12px;
+	border: 1px solid #cdd9e5;
+	border-radius: 10px;
+	font-size: 0.9rem;
+	min-width: 240px;
+}
+
+.table-wrap {
+	overflow-x: auto;
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+	margin-top: 10px;
+}
+
+th,
+td {
+	text-align: left;
+	padding: 10px;
+	border-bottom: 1px solid #e5edf6;
+}
+
+.actions-cell {
+	display: flex;
+	gap: 8px;
+}
+
+.error-text {
+	color: #b22a2a;
+	font-weight: 600;
+}
+
+@media (max-width: 768px) {
+	.form-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.actions-cell {
+		flex-direction: column;
+	}
+
+	.search-input {
+		min-width: 100%;
+	}
+}
